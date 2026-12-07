@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.bestprice.gr/cat/2591/laptops/f/1_9/apple-macbook.html\nCall log:\n  - navigating to \"https://www.bestprice.gr/cat/2591/laptops/f/1_9/apple-macbook.html\", waiting until \"domcontentloaded\"\n",
-   "fails": 1
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1148,
   "uidvalidity": 1
@@ -47,7 +42,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 13\" 2022 (M2 chip 8-Core/8GB/256GB SSD/10-Core GPU)",
    "old_price": null,
-   "price": 1130.0,
+   "price": 1299.0,
    "url": "https://www.bestprice.gr/item/2157660418/apple-macbook-pro-13-2022.html"
   },
   "bestprice|www.bestprice.gr/item/2159167301/apple-macbook-pro-14-2023.html": {
@@ -457,7 +452,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 15-Core/24GB/1TB SSD/16-Core GPU)",
    "old_price": null,
-   "price": 3292.04,
+   "price": 3448.89,
    "url": "https://www.bestprice.gr/item/2164854319/apple-macbook-pro-14-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854320/apple-macbook-pro-14-2026-touch.html": {
@@ -1441,5 +1436,5 @@
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-16-m5-pro-chip-apple-m5-pro-18-cores-48gb-1tb-ssd20-cores-gpumacos-space-black/2181852"
   }
  },
- "report": "2026-W49"
+ "report": "2026-W50"
 }
