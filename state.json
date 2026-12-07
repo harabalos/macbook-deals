@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "bestprice": {
+   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
+   "fails": 1
+  }
+ },
  "mail": {
   "last_uid": 1148,
   "uidvalidity": 1
@@ -1039,7 +1044,7 @@
    "high": 2499.0,
    "in_stock": null,
    "low": 2499.0,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/24GB/1TB SSD/10 Cores GPU/macOS) Silver",
    "old_price": null,
    "price": 2499.0,
