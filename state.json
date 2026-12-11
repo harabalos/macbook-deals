@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "bestprice": {
+   "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.bestprice.gr/cat/2591/laptops/f/1_9/apple-macbook.html\nCall log:\n  - navigating to \"https://www.bestprice.gr/cat/2591/laptops/f/1_9/apple-macbook.html\", waiting until \"domcontentloaded\"\n",
+   "fails": 1
+  }
+ },
  "mail": {
   "last_uid": 1148,
   "uidvalidity": 1
@@ -639,7 +644,7 @@
    "high": 2249.99,
    "in_stock": null,
    "low": 1399.99,
-   "missing": 1,
+   "missing": 2,
    "name": "Apple MacBook Pro 14 M5 10-Core/16GB/1TB/10-Core GPU Space Black Laptop",
    "old_price": 2249.99,
    "price": 1399.99,
@@ -907,7 +912,7 @@
   },
   "kotsovolos|www.kotsovolos.gr/computing/laptop-tablet-ipad/notebook-macbook-ultrabook/342541-apple-macbook-pro-14-proled-xdr-m5-pro-18-core-48gb-1tb-20-core-gpu-space-black": {
    "high": 4349.99,
-   "in_stock": true,
+   "in_stock": false,
    "low": 4349.99,
    "missing": 0,
    "name": "Apple MacBook Pro 14'' M5 Pro Chip PROLED XDR Display 18-Core/48GB/1TB/20-Core GPU Space Black Laptop",
