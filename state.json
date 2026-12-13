@@ -1,7 +1,12 @@
 {
- "health": {},
+ "health": {
+  "bestprice": {
+   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
+   "fails": 1
+  }
+ },
  "mail": {
-  "last_uid": 1148,
+  "last_uid": 1149,
   "uidvalidity": 1
  },
  "products": {
@@ -639,7 +644,7 @@
    "high": 2249.99,
    "in_stock": null,
    "low": 1399.99,
-   "missing": 3,
+   "missing": 0,
    "name": "Apple MacBook Pro 14 M5 10-Core/16GB/1TB/10-Core GPU Space Black Laptop",
    "old_price": 2249.99,
    "price": 1399.99,
@@ -649,7 +654,7 @@
    "high": 2499.99,
    "in_stock": null,
    "low": 2499.99,
-   "missing": 1,
+   "missing": 0,
    "name": "Apple MacBook Pro 14 M5 10-Core/24GB/1TB/10-Core GPU Silver Laptop",
    "old_price": null,
    "price": 2499.99,
