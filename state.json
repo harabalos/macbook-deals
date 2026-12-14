@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 1
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1149,
   "uidvalidity": 1
@@ -64,7 +59,7 @@
    "high": 1603.69,
    "in_stock": true,
    "low": 1603.69,
-   "missing": 2,
+   "missing": 3,
    "name": "Apple MacBook Pro 14\" 2023 (M3 chip 8-Core/8GB/1TB SSD/10-Core GPU)",
    "old_price": null,
    "price": 1603.69,
@@ -517,7 +512,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 Touch (M5 Max Chip 18-Core/48GB/2TB SSD/40-Core GPU)",
    "old_price": null,
-   "price": 6099.0,
+   "price": 6348.89,
    "url": "https://www.bestprice.gr/item/2164854325/apple-macbook-pro-16-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854694/apple-macbook-pro-14-2026.html": {
@@ -644,7 +639,7 @@
    "high": 2249.99,
    "in_stock": null,
    "low": 1399.99,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple MacBook Pro 14 M5 10-Core/16GB/1TB/10-Core GPU Space Black Laptop",
    "old_price": 2249.99,
    "price": 1399.99,
@@ -652,7 +647,7 @@
   },
   "kotsovolos|www.kotsovolos.gr/computing/laptop-tablet-ipad/notebook-macbook-ultrabook/329799-apple-mb-pro-14-m5-10-24-1t-10g-slv": {
    "high": 2499.99,
-   "in_stock": null,
+   "in_stock": false,
    "low": 2499.99,
    "missing": 0,
    "name": "Apple MacBook Pro 14 M5 10-Core/24GB/1TB/10-Core GPU Silver Laptop",
