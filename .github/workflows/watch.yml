@@ -9,6 +9,10 @@ on:
         description: "Test only: print alerts in the log, send and save nothing"
         type: boolean
         default: false
+      test_message:
+        description: "Send one test alert to Telegram (to check that notifications ring)"
+        type: boolean
+        default: false
 
 # one check at a time; a run that is still going makes the next one wait
 concurrency:
@@ -36,7 +40,7 @@ jobs:
       - run: command -v google-chrome || python -m playwright install --with-deps chromium
 
       - name: Check stores and newsletters
-        run: python watcher.py ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python watcher.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.test_message && '--test-message' || '' }}
         env:
           # Plaisio answers 403 to GitHub's servers; its prices still show up via BestPrice
           SKIP_SOURCES: plaisio
@@ -48,7 +52,7 @@ jobs:
 
       # remember prices for the next run (also keeps the schedule from being paused for inactivity)
       - name: Save state
-        if: always() && !inputs.dry_run
+        if: always() && !inputs.dry_run && !inputs.test_message
         run: |
           [ -f state.json ] || exit 0
           git config user.name "macbook-deals-bot"

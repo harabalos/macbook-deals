@@ -323,6 +323,9 @@ def src_kotsovolos(browser):
     return out
 
 
+PUBLIC_OLD = re.compile(r"Αρχική\s*:?\s*([\d.]+\s*,\s*\d{2})\s*€")
+
+
 def src_public(browser):
     url = "https://www.public.gr/cat/apple/macbook"
     found = {}
@@ -339,8 +342,25 @@ def src_public(browser):
                                 .some(s => s.textContent.includes('ItemList'))""", timeout=40000)
         load_all(pg, collect, listing_total(pg))
         collect()
+        # JSON-LD has only the current price: the crossed-out one ("Αρχική : 1.499,00€") and
+        # stock are only in the product tiles, which stay on the page after each batch.
+        tiles = pg.evaluate("""() => [...document.querySelectorAll('div.product-tile-container')].map(t => {
+            const a = t.querySelector('a[href*="/product/"]');
+            return [a ? a.href : '', (t.innerText || '').replace(/\\s+/g, ' ')]; })""")
     finally:
         pg.close()
+    for href, text in tiles:
+        p = found.get(canon(href)) if href else None
+        if not p:
+            continue
+        m = PUBLIC_OLD.search(text)
+        old = parse_eur(m.group(1).replace(" ", "")) if m else None
+        if old and old > p["price"]:
+            p["old_price"] = old
+        if re.search(r"Άμεσα Διαθέσιμο|Διαθέσιμο (?:σε|για)", text):
+            p["in_stock"] = True
+        elif re.search(r"Μη Διαθέσιμο|Εξαντλήθηκε", text, re.I):
+            p["in_stock"] = False
     return list(found.values())
 
 
@@ -466,6 +486,10 @@ def compare(state, store, items, alerts):
             alerts.append((f"{icon} <b>Πτώση τιμής −{eur(drop)} (−{pct:.0f}%)</b>\n"
                            f"<b>{shop}</b>: {esc(it['name'])}\n"
                            f"{eur(old['price'])} → <b>{eur(price)}</b>{low_note}{extra}\n👉 {it['url']}", True))
+        elif discounted and not old.get("old_price") and price <= old["price"]:  # discount newly shown
+            alerts.append((f"🔥 <b>Έκπτωση −{off:.0f}% (−{eur(it['old_price'] - price)})</b>\n"
+                           f"<b>{shop}</b>: {esc(it['name'])}\n"
+                           f"{shown_off}<b>{eur(price)}</b>{extra}\n👉 {it['url']}", True))
         elif back and discounted:  # a sold-out deal is buyable again
             alerts.append((f"✅ <b>Ξανά διαθέσιμο με −{off:.0f}%</b>\n<b>{shop}</b>: {esc(it['name'])}\n"
                            f"{shown_off}<b>{eur(price)}</b>{extra}\n👉 {it['url']}", True))
@@ -608,6 +632,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="print alerts instead of sending them")
     ap.add_argument("--only", nargs="+", choices=[*SOURCES, "newsletter"], help="check only these sources")
     ap.add_argument("--telegram-chat-id", action="store_true", help="print chats that messaged the bot")
+    ap.add_argument("--test-message", action="store_true", help="send one test alert (with sound) and stop")
     args = ap.parse_args()
 
     if args.telegram_chat_id:
@@ -615,6 +640,11 @@ def main():
             chat = (u.get("message") or u.get("channel_post") or {}).get("chat", {})
             if chat:
                 print(chat["id"], chat.get("username") or chat.get("title") or chat.get("first_name"))
+        return
+
+    if args.test_message:
+        send([("🔔 <b>Δοκιμαστικό μήνυμα</b>\nΈτσι θα έρχεται μια προσφορά για MacBook Pro: "
+               "με ήχο και ειδοποίηση. Αν το άκουσες, όλα είναι σωστά ρυθμισμένα.", True)], args.dry_run)
         return
 
     telegram_ready = os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")
