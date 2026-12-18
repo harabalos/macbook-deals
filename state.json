@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "bestprice": {
+   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
+   "fails": 1
+  }
+ },
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
@@ -659,7 +664,7 @@
    "high": 2249.99,
    "in_stock": null,
    "low": 1399.99,
-   "missing": 3,
+   "missing": 0,
    "name": "Apple MacBook Pro 14 M5 10-Core/16GB/1TB/10-Core GPU Space Black Laptop",
    "old_price": 2249.99,
    "price": 1399.99,
@@ -1038,31 +1043,31 @@
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-silver/2073367": {
    "high": 2249.0,
    "in_stock": null,
-   "low": 2249.0,
+   "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Silver",
-   "old_price": null,
-   "price": 2249.0,
+   "old_price": 2249.0,
+   "price": 2099.0,
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-silver/2073367"
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-space-black/2073366": {
    "high": 2249.0,
    "in_stock": true,
-   "low": 2249.0,
+   "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Space Black",
-   "old_price": null,
-   "price": 2249.0,
+   "old_price": 2249.0,
+   "price": 2099.0,
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-space-black/2073366"
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb512gb-ssd10-cores-gpumacos-space-black/2073364": {
-   "high": 1249.0,
+   "high": 1299.0,
    "in_stock": null,
    "low": 1249.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/512GB SSD/10 Cores GPU/macOS) Space Black",
-   "old_price": 1499.0,
-   "price": 1249.0,
+   "old_price": null,
+   "price": 1299.0,
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb512gb-ssd10-cores-gpumacos-space-black/2073364"
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores24gb1tb-ssd10-cores-gpumacos-silver/2073369": {
@@ -1078,11 +1083,11 @@
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores24gb1tb-ssd10-cores-gpumacos-space-black/2073368": {
    "high": 2499.0,
    "in_stock": null,
-   "low": 2499.0,
+   "low": 2299.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/24GB/1TB SSD/10 Cores GPU/macOS) Space Black",
-   "old_price": null,
-   "price": 2499.0,
+   "old_price": 2499.0,
+   "price": 2299.0,
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores24gb1tb-ssd10-cores-gpumacos-space-black/2073368"
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores32gb1tb-ssd10-cores-gpumacos-silver/2073371": {
@@ -1127,7 +1132,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-pro-chip-qhd-apple-m5-pro-15-cores24gb1tb-ssd16-cores-gpumacos-silver/2073373": {
    "high": 2999.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2999.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Pro Chip QHD+ (Apple M5 Pro 15 Cores/24GB/1TB SSD/16 Cores GPU/macOS) Silver",
@@ -1207,7 +1212,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m6-chip-qhd-apple-m6-12-cores24-gb1tb-ssd12-cores-gpumacos-space-black/2181359": {
    "high": 2599.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2599.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M6 Chip QHD+ (Apple M6 12 Cores/24 GB/1TB SSD/12 Cores GPU/macOS) Space Black",
@@ -1377,7 +1382,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-14-m5-pro-chip-apple-m5-pro-18-cores-48gb-1tb-ssd20-cores-gpumacos-space-black/2181846": {
    "high": 4349.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 4349.0,
    "missing": 0,
    "name": "Apple Macbook Pro with PROLED XDR Touch 14\" M5 Pro Chip (Apple M5 Pro 18 Cores/ 48GB/ 1TB SSD/20 Cores GPU/macOS) Space Black",
