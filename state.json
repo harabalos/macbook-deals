@@ -2,7 +2,7 @@
  "health": {
   "bestprice": {
    "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 2
+   "fails": 3
   }
  },
  "mail": {
