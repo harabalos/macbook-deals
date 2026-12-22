@@ -2,7 +2,7 @@
  "health": {
   "bestprice": {
    "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 1
+   "fails": 2
   }
  },
  "mail": {
@@ -1094,7 +1094,7 @@
    "high": 2499.0,
    "in_stock": null,
    "low": 2299.0,
-   "missing": 1,
+   "missing": 2,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/24GB/1TB SSD/10 Cores GPU/macOS) Space Black",
    "old_price": 2499.0,
    "price": 2299.0,
@@ -1392,7 +1392,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-14-m5-pro-chip-apple-m5-pro-18-cores-48gb-1tb-ssd20-cores-gpumacos-space-black/2181846": {
    "high": 4349.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 4349.0,
    "missing": 0,
    "name": "Apple Macbook Pro with PROLED XDR Touch 14\" M5 Pro Chip (Apple M5 Pro 18 Cores/ 48GB/ 1TB SSD/20 Cores GPU/macOS) Space Black",
