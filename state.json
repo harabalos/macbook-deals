@@ -39,7 +39,7 @@
    "high": 1499.0,
    "in_stock": true,
    "low": 1130.0,
-   "missing": 1,
+   "missing": 2,
    "name": "Apple MacBook Pro 13\" 2022 (M2 chip 8-Core/8GB/256GB SSD/10-Core GPU)",
    "old_price": null,
    "price": 1299.0,
@@ -132,7 +132,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 (M5 Pro Chip 15-Core/24GB/1TB SSD/16-Core GPU)",
    "old_price": null,
-   "price": 2784.0,
+   "price": 2785.95,
    "url": "https://www.bestprice.gr/item/2163724842/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2163724843/apple-macbook-pro-14-2026.html": {
@@ -927,7 +927,7 @@
   },
   "kotsovolos|www.kotsovolos.gr/computing/laptop-tablet-ipad/notebook-macbook-ultrabook/342537-apple-macbook-pro-14-m6-12-core-32gb-1tb-12-core-gpu-silver": {
    "high": 2799.99,
-   "in_stock": true,
+   "in_stock": false,
    "low": 2799.99,
    "missing": 0,
    "name": "Apple MacBook Pro 14 M6 12-Core/32GB/1TB/12-Core GPU Silver Laptop",
@@ -1217,7 +1217,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m6-chip-qhd-apple-m6-12-cores16-gb1tb-ssd12-cores-gpumacos-silver/2181358": {
    "high": 2350.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 2350.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M6 Chip QHD+ (Apple M6 12 Cores/16 GB/1TB SSD/12 Cores GPU/macOS) Silver",
