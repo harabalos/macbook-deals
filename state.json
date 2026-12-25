@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 1
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
@@ -211,13 +206,13 @@
    "url": "https://www.bestprice.gr/item/2163726547/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2163726548/apple-macbook-pro-16-2026.html": {
-   "high": 4038.45,
+   "high": 4132.44,
    "in_stock": true,
    "low": 3199.0,
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 (M5 Pro Chip 18-Core/48GB/1TB SSD/20-Core GPU)",
    "old_price": null,
-   "price": 4038.45,
+   "price": 4132.44,
    "url": "https://www.bestprice.gr/item/2163726548/apple-macbook-pro-16-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2163726549/apple-macbook-pro-14-2025.html": {
