@@ -1317,7 +1317,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-16-m5-pro-chip-qhd-apple-m5-pro-18-cores24gb1tb-ssd20-cores-gpumacos-space-black/2073378": {
    "high": 3498.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 3498.0,
    "missing": 0,
    "name": "Apple MacBook Pro 16\" M5 Pro Chip QHD+ (Apple M5 Pro 18 Cores/24GB/1TB SSD/20 Cores GPU/macOS) Space Black",
@@ -1407,7 +1407,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-14-m5-pro-chip-apple-m5-pro-18-cores-48gb-1tb-ssd20-cores-gpumacos-silver/2181845": {
    "high": 4349.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 4349.0,
    "missing": 0,
    "name": "Apple Macbook Pro with PROLED XDR Touch 14\" M5 Pro Chip (Apple M5 Pro 18 Cores/ 48GB/ 1TB SSD/20 Cores GPU/macOS) Silver",
@@ -1477,7 +1477,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-16-m5-pro-chip-apple-m5-pro-18-cores-24gb-1tb-ssd20-cores-gpumacos-space-black/2181850": {
    "high": 4049.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 4049.0,
    "missing": 0,
    "name": "Apple Macbook Pro with PROLED XDR Touch 16\" M5 Pro Chip (Apple M5 Pro 18 Cores/ 24GB/ 1TB SSD/20 Cores GPU/macOS) Space Black",
