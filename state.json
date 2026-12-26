@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 3
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
