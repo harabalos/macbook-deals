@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 4
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
@@ -24,7 +19,7 @@
    "high": 3184.99,
    "in_stock": true,
    "low": 3184.0,
-   "missing": 1,
+   "missing": 2,
    "name": "Apple MacBook Pro 14\" 2021 (M1 Pro chip 10-Core/16GB/1TB SSD/16-Core GPU)",
    "old_price": null,
    "price": 3184.99,
@@ -124,7 +119,7 @@
    "high": 2499.99,
    "in_stock": true,
    "low": 2343.54,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple MacBook Pro 14\" 2025 (M5 Chip 10-Core/24GB/1TB SSD/10-Core GPU)",
    "old_price": null,
    "price": 2499.99,
@@ -387,7 +382,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 (M5 Max Chip 18-Core/64GB/2TB SSD/40-Core GPU)",
    "old_price": null,
-   "price": 6939.9,
+   "price": 6929.9,
    "url": "https://www.bestprice.gr/item/2164002451/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2164259160/apple-macbook-pro-14-2026.html": {
@@ -443,11 +438,11 @@
   "bestprice|www.bestprice.gr/item/2164843822/apple-macbook-pro-14-2026.html": {
    "high": 2348.89,
    "in_stock": true,
-   "low": 2162.68,
+   "low": 2005.15,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 (M6 Chip 12-Core/16GB/1TB SSD/12-Core GPU)",
    "old_price": null,
-   "price": 2182.91,
+   "price": 2005.15,
    "url": "https://www.bestprice.gr/item/2164843822/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2164854319/apple-macbook-pro-14-2026-touch.html": {
@@ -457,7 +452,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 15-Core/24GB/1TB SSD/16-Core GPU)",
    "old_price": null,
-   "price": 3122.44,
+   "price": 3124.56,
    "url": "https://www.bestprice.gr/item/2164854319/apple-macbook-pro-14-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854320/apple-macbook-pro-14-2026-touch.html": {
@@ -473,11 +468,11 @@
   "bestprice|www.bestprice.gr/item/2164854321/apple-macbook-pro-14-2026-touch-mj2m4gr-a.html": {
    "high": 5348.89,
    "in_stock": true,
-   "low": 4921.64,
+   "low": 4539.85,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Max Chip 18-Core/36GB/2TB SSD/32-Core GPU) [MJ2M4GR/A |",
    "old_price": null,
-   "price": 4921.64,
+   "price": 4539.85,
    "url": "https://www.bestprice.gr/item/2164854321/apple-macbook-pro-14-2026-touch-mj2m4gr-a.html"
   },
   "bestprice|www.bestprice.gr/item/2164854321/apple-macbook-pro-14-2026-touch.html": {
@@ -493,51 +488,51 @@
   "bestprice|www.bestprice.gr/item/2164854323/apple-macbook-pro-16-2026-touch.html": {
    "high": 4048.89,
    "in_stock": true,
-   "low": 3611.0,
+   "low": 3401.02,
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 Touch (M5 Pro Chip 18-Core/24GB/1TB SSD/20-Core GPU)",
    "old_price": null,
-   "price": 3715.42,
+   "price": 3401.02,
    "url": "https://www.bestprice.gr/item/2164854323/apple-macbook-pro-16-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854324/apple-macbook-pro-16-2026-touch.html": {
    "high": 5748.89,
    "in_stock": true,
-   "low": 5169.19,
+   "low": 5064.28,
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 Touch (M5 Max Chip 18-Core/36GB/2TB SSD/32-Core GPU)",
    "old_price": null,
-   "price": 5293.82,
+   "price": 5064.28,
    "url": "https://www.bestprice.gr/item/2164854324/apple-macbook-pro-16-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854325/apple-macbook-pro-16-2026-touch.html": {
    "high": 6348.89,
    "in_stock": true,
-   "low": 5851.17,
+   "low": 5606.66,
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 Touch (M5 Max Chip 18-Core/48GB/2TB SSD/40-Core GPU)",
    "old_price": null,
-   "price": 5851.17,
+   "price": 5606.66,
    "url": "https://www.bestprice.gr/item/2164854325/apple-macbook-pro-16-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854694/apple-macbook-pro-14-2026.html": {
    "high": 2598.89,
    "in_stock": true,
-   "low": 2368.63,
+   "low": 2259.81,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 (M6 Chip 12-Core/24GB/1TB SSD/12-Core GPU)",
    "old_price": null,
-   "price": 2387.34,
+   "price": 2259.81,
    "url": "https://www.bestprice.gr/item/2164854694/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2164854695/apple-macbook-pro-14-2026.html": {
    "high": 2798.89,
    "in_stock": true,
-   "low": 2590.63,
+   "low": 2521.61,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 (M6 Chip 12-Core/32GB/1TB SSD/12-Core GPU)",
    "old_price": null,
-   "price": 2590.63,
+   "price": 2521.61,
    "url": "https://www.bestprice.gr/item/2164854695/apple-macbook-pro-14-2026.html"
   },
   "bestprice|www.bestprice.gr/item/2164855826/apple-macbook-pro-16-2026-touch.html": {
@@ -547,17 +542,17 @@
    "missing": 0,
    "name": "Apple MacBook Pro 16\" 2026 Touch (M5 Pro Chip 18-Core/48GB/1TB SSD/20-Core GPU)",
    "old_price": null,
-   "price": 3955.15,
+   "price": 3997.21,
    "url": "https://www.bestprice.gr/item/2164855826/apple-macbook-pro-16-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164855827/apple-macbook-pro-14-2026-touch.html": {
    "high": 4348.89,
    "in_stock": true,
-   "low": 3917.99,
+   "low": 3675.91,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 18-Core/48GB/1TB SSD/20-Core GPU)",
    "old_price": null,
-   "price": 3955.15,
+   "price": 3675.91,
    "url": "https://www.bestprice.gr/item/2164855827/apple-macbook-pro-14-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164868073/apple-macbook-pro-14-2026.html": {
@@ -644,7 +639,7 @@
    "high": 5379.0,
    "in_stock": true,
    "low": 5379.0,
-   "missing": 1,
+   "missing": 2,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 18-Core/64GB/2TB SSD/20-Core GPU)",
    "old_price": null,
    "price": 5379.0,
@@ -1082,7 +1077,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-silver/2073367": {
    "high": 2249.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Silver",
@@ -1252,7 +1247,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m6-chip-qhd-apple-m6-12-cores24-gb1tb-ssd12-cores-gpumacos-space-black/2181359": {
    "high": 2599.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2599.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M6 Chip QHD+ (Apple M6 12 Cores/24 GB/1TB SSD/12 Cores GPU/macOS) Space Black",
@@ -1334,9 +1329,9 @@
    "high": 4199.0,
    "in_stock": null,
    "low": 3199.0,
-   "missing": 3,
+   "missing": 0,
    "name": "Apple MacBook Pro 16\" M5 Pro Chip QHD+ (Apple M5 Pro 18 Cores/48GB/1TB SSD/20 Cores GPU/macOS) Space Black",
-   "old_price": null,
+   "old_price": 4199.0,
    "price": 3199.0,
    "url": "https://www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-16-m5-pro-chip-qhd-apple-m5-pro-18-cores48gb1tb-ssd20-cores-gpumacos-space-black/2073380"
   },
