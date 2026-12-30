@@ -119,7 +119,7 @@
    "high": 2499.99,
    "in_stock": true,
    "low": 2343.54,
-   "missing": 2,
+   "missing": 3,
    "name": "Apple MacBook Pro 14\" 2025 (M5 Chip 10-Core/24GB/1TB SSD/10-Core GPU)",
    "old_price": null,
    "price": 2499.99,
@@ -1167,7 +1167,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-pro-chip-qhd-apple-m5-pro-15-cores24gb1tb-ssd16-cores-gpumacos-silver/2073373": {
    "high": 2999.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2999.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Pro Chip QHD+ (Apple M5 Pro 15 Cores/24GB/1TB SSD/16 Cores GPU/macOS) Silver",
@@ -1337,7 +1337,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-mge44gra-16-m5-pro-chip-qhd-apple-m5-pro-18-cores24gb1tb-ssd20-cores-gpumacos-silver/2073379": {
    "high": 3498.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 3498.0,
    "missing": 0,
    "name": "Apple MacBook Pro MGE44GR/A 16\" M5 Pro Chip QHD+ (Apple M5 Pro 18 Cores/24GB/1TB SSD/20 Cores GPU/macOS) Silver",
@@ -1497,7 +1497,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-with-proled-xdr-touch-16-m5-pro-chip-apple-m5-pro-18-cores-48gb-1tb-ssd20-cores-gpumacos-space-black/2181852": {
    "high": 4699.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 4699.0,
    "missing": 0,
    "name": "Apple Macbook Pro with PROLED XDR Touch 16\" M5 Pro Chip (Apple M5 Pro 18 Cores/ 48GB/ 1TB SSD/20 Cores GPU/macOS) Space Black",
