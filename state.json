@@ -452,7 +452,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 15-Core/24GB/1TB SSD/16-Core GPU)",
    "old_price": null,
-   "price": 3122.44,
+   "price": 3114.0,
    "url": "https://www.bestprice.gr/item/2164854319/apple-macbook-pro-14-2026-touch.html"
   },
   "bestprice|www.bestprice.gr/item/2164854320/apple-macbook-pro-14-2026-touch.html": {
@@ -927,7 +927,7 @@
   },
   "kotsovolos|www.kotsovolos.gr/computing/laptop-tablet-ipad/notebook-macbook-ultrabook/342537-apple-macbook-pro-14-m6-12-core-32gb-1tb-12-core-gpu-silver": {
    "high": 2799.99,
-   "in_stock": false,
+   "in_stock": true,
    "low": 2799.99,
    "missing": 0,
    "name": "Apple MacBook Pro 14 M6 12-Core/32GB/1TB/12-Core GPU Silver Laptop",
@@ -1077,7 +1077,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-silver/2073367": {
    "high": 2249.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Silver",
@@ -1167,7 +1167,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-pro-chip-qhd-apple-m5-pro-15-cores24gb1tb-ssd16-cores-gpumacos-silver/2073373": {
    "high": 2999.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2999.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Pro Chip QHD+ (Apple M5 Pro 15 Cores/24GB/1TB SSD/16 Cores GPU/macOS) Silver",
