@@ -1,7 +1,7 @@
 {
  "health": {
-  "public": {
-   "error": "TimeoutError: Page.wait_for_function: Timeout 40000ms exceeded.",
+  "bestprice": {
+   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
    "fails": 1
   }
  },
@@ -932,7 +932,7 @@
   },
   "kotsovolos|www.kotsovolos.gr/computing/laptop-tablet-ipad/notebook-macbook-ultrabook/342537-apple-macbook-pro-14-m6-12-core-32gb-1tb-12-core-gpu-silver": {
    "high": 2799.99,
-   "in_stock": true,
+   "in_stock": false,
    "low": 2799.99,
    "missing": 0,
    "name": "Apple MacBook Pro 14 M6 12-Core/32GB/1TB/12-Core GPU Silver Laptop",
@@ -1092,7 +1092,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-space-black/2073366": {
    "high": 2249.0,
-   "in_stock": true,
+   "in_stock": null,
    "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Space Black",
