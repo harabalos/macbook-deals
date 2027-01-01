@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "public": {
+   "error": "TimeoutError: Page.wait_for_function: Timeout 40000ms exceeded.",
+   "fails": 1
+  }
+ },
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
@@ -79,7 +84,7 @@
    "high": 4099.0,
    "in_stock": true,
    "low": 3899.0,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple Macbook Pro 14\" 2024 (M4 Max chip 14-Core/36GB/1TB SSD/32-Core GPU)",
    "old_price": null,
    "price": 4099.0,
@@ -112,7 +117,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2025 (M5 Chip 10-Core/16GB/1TB SSD/10-Core GPU)",
    "old_price": null,
-   "price": 2089.88,
+   "price": 2099.0,
    "url": "https://www.bestprice.gr/item/2162809637/apple-macbook-pro-14-2025.html"
   },
   "bestprice|www.bestprice.gr/item/2162809639/apple-macbook-pro-14-2025.html": {
@@ -629,7 +634,7 @@
    "high": 4119.0,
    "in_stock": true,
    "low": 4119.0,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 15-Core/48GB/1TB SSD/16-Core GPU)",
    "old_price": null,
    "price": 4119.0,
@@ -649,7 +654,7 @@
    "high": 4819.0,
    "in_stock": true,
    "low": 4819.0,
-   "missing": 0,
+   "missing": 1,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 18-Core/64GB/1TB SSD/20-Core GPU)",
    "old_price": null,
    "price": 4819.0,
