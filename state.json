@@ -1,10 +1,5 @@
 {
- "health": {
-  "bestprice": {
-   "error": "RuntimeError: βρέθηκαν 0 MacBook Pro (άλλαξε η σελίδα;)",
-   "fails": 1
-  }
- },
+ "health": {},
  "mail": {
   "last_uid": 1151,
   "uidvalidity": 1
@@ -84,7 +79,7 @@
    "high": 4099.0,
    "in_stock": true,
    "low": 3899.0,
-   "missing": 1,
+   "missing": 0,
    "name": "Apple Macbook Pro 14\" 2024 (M4 Max chip 14-Core/36GB/1TB SSD/32-Core GPU)",
    "old_price": null,
    "price": 4099.0,
@@ -117,7 +112,7 @@
    "missing": 0,
    "name": "Apple MacBook Pro 14\" 2025 (M5 Chip 10-Core/16GB/1TB SSD/10-Core GPU)",
    "old_price": null,
-   "price": 2099.0,
+   "price": 2089.88,
    "url": "https://www.bestprice.gr/item/2162809637/apple-macbook-pro-14-2025.html"
   },
   "bestprice|www.bestprice.gr/item/2162809639/apple-macbook-pro-14-2025.html": {
@@ -634,7 +629,7 @@
    "high": 4119.0,
    "in_stock": true,
    "low": 4119.0,
-   "missing": 1,
+   "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 15-Core/48GB/1TB SSD/16-Core GPU)",
    "old_price": null,
    "price": 4119.0,
@@ -654,7 +649,7 @@
    "high": 4819.0,
    "in_stock": true,
    "low": 4819.0,
-   "missing": 1,
+   "missing": 0,
    "name": "Apple MacBook Pro 14\" 2026 Touch (M5 Pro Chip 18-Core/64GB/1TB SSD/20-Core GPU)",
    "old_price": null,
    "price": 4819.0,
@@ -1092,7 +1087,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-chip-qhd-apple-m5-10-cores16gb1tb-ssd10-cores-gpumacos-space-black/2073366": {
    "high": 2249.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 2099.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Chip QHD+ (Apple M5 10 Cores/16GB/1TB SSD/10 Cores GPU/macOS) Space Black",
@@ -1172,7 +1167,7 @@
   },
   "public|www.public.gr/product/computers-and-software/laptops/apple-macbook-pro-14-m5-pro-chip-qhd-apple-m5-pro-15-cores24gb1tb-ssd16-cores-gpumacos-silver/2073373": {
    "high": 2999.0,
-   "in_stock": null,
+   "in_stock": true,
    "low": 2999.0,
    "missing": 0,
    "name": "Apple MacBook Pro 14\" M5 Pro Chip QHD+ (Apple M5 Pro 15 Cores/24GB/1TB SSD/16 Cores GPU/macOS) Silver",
